@@ -1,5 +1,5 @@
-#include "JsonSdkGenerator.h"
-#include "DumpspaceGenerator.h"
+#include "Generators/JsonSdkGenerator.h"
+#include "Generators/DumpspaceGenerator.h"
 
 #include "Unreal/ObjectArray.h"
 #include "Managers/DependencyManager.h"

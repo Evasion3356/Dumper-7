@@ -358,9 +358,14 @@ enum class EMappingsTypeFlags : uint8
 	ClassProperty,
 	MulticastInlineDelegateProperty,
 	SoftClassProperty,
+	MulticastSparseDelegateProperty,
+	LargeWorldCoordinatesRealProperty,
 	VerseStringProperty,
 	VerseDynamicProperty,
 	VerseFunctionProperty,
+	VValueProperty,
+	VRestValueProperty,
+	VCellProperty,
 
 	Unknown = 0xFF
 };
